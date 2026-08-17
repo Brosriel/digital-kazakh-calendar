@@ -1,75 +1,36 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Digital Heritage Hub — Kazakh National Holidays</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Digital Heritage Hub</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="hero">
-  <div class="hero-inner">
-    <div class="brand"><span class="brand-mark">✦</span><span>Digital Heritage Hub</span></div>
-    <div class="hero-copy">
-      <p class="eyebrow">ENGLISH LEARNING • KAZAKH CULTURE</p>
-      <h1>Digital interactive calendar<br>of Kazakh national holidays</h1>
-      <p class="subtitle">Explore traditions, learn English vocabulary, and test your knowledge.</p>
-    </div>
-  </div>
-</header>
+<header><div class="wrap nav"><a class="brand" href="#">✦ Digital Heritage Hub</a><nav><a href="#calendar">Calendar</a><a href="#about">About</a><a href="#progress">Progress</a></nav></div></header>
+<section class="hero"><div class="wrap hero-grid"><div>
+<p class="eyebrow">ENGLISH LEARNING • KAZAKH CULTURE • 2026</p>
+<h1>Discover Kazakhstan<br><em>one month at a time.</em></h1>
+<p class="lead">An interactive educational calendar where students explore traditions, national symbols, important dates and cultural vocabulary while practicing English.</p>
+<a class="btn gold" href="#calendar">Explore the calendar →</a>
+</div><div class="art"><div class="sun"></div><div class="hill h1"></div><div class="hill h2"></div><div class="art-card"><small>FEATURED</small><b>Nauryz</b><span>Renewal • Friendship • Spring</span></div></div></div></section>
+<div class="stats"><div><b>12</b><span>monthly topics</span></div><div><b>40+</b><span>quiz questions</span></div><div><b>60+</b><span>English words</span></div><div><b>100%</b><span>interactive</span></div></div>
+<section id="calendar" class="section wrap"><div class="heading"><div><p class="eyebrow dark">THE YEAR AT A GLANCE</p><h2>Explore the calendar</h2><p>Choose a month to read, learn vocabulary and complete a quiz.</p></div><strong class="pill">2026 • Kazakhstan</strong></div><div id="calendarGrid" class="grid"></div></section>
+<section id="about" class="section soft"><div class="wrap about"><div><p class="eyebrow dark">LEARN BY EXPLORING</p><h2>More than a calendar</h2><p class="big">Each month combines cultural reading, English vocabulary and several quiz questions. The goal is to help students talk about Kazakhstan in English with confidence.</p></div><div class="features"><article><b>01</b><div><h3>Read</h3><p>Learn a short cultural story.</p></div></article><article><b>02</b><div><h3>Learn</h3><p>Study English words with Kazakh translations.</p></div></article><article><b>03</b><div><h3>Quiz</h3><p>Check your knowledge with multiple questions.</p></div></article><article><b>04</b><div><h3>Track</h3><p>Save completed months in your browser.</p></div></article></div></div></section>
+<section id="progress" class="section"><div class="wrap progress"><div><p class="eyebrow dark">YOUR LEARNING JOURNEY</p><h2>Keep going</h2><p id="summary">0 of 12 months completed.</p></div><div><b id="percent">0%</b><div class="track"><i id="fill"></i></div><small>Your progress is saved in this browser.</small></div><button id="reset" class="outline">Reset progress</button></div></section>
+<footer><div class="wrap"><span>Digital Heritage Hub</span><span>English learning through Kazakh culture</span></div></footer>
 
-<main class="container">
-  <section class="intro">
-    <div>
-      <p class="section-label">2026 • INTERACTIVE LEARNING</p>
-      <h2>Explore the year</h2>
-      <p>Click a highlighted month to open its cultural story and mini quiz.</p>
-    </div>
-    <div class="progress-card">
-      <span>Your progress</span>
-      <strong id="progressText">0 / 12 completed</strong>
-      <div class="progress-track"><div id="progressBar"></div></div>
-    </div>
-  </section>
-
-  <section id="calendar" class="calendar-grid" aria-label="Calendar months"></section>
-
-  <section class="learning-tip">
-    <div class="tip-icon">💡</div>
-    <div><strong>Learning tip</strong><p>Read the English text aloud, learn the vocabulary, and take the quiz for each month.</p></div>
-  </section>
-</main>
-
-<div id="modal" class="modal" aria-hidden="true">
-  <div class="modal-backdrop" data-close></div>
-  <article class="modal-card" role="dialog" aria-modal="true">
-    <button class="close-btn" data-close aria-label="Close">×</button>
-    <div id="modalIcon" class="modal-icon">🇰🇿</div>
-    <p id="modalMonth" class="section-label"></p>
-    <h2 id="modalTitle"></h2>
-    <p id="modalDescription" class="modal-description"></p>
-
-    <div class="content-block">
-      <h3>📚 Vocabulary</h3>
-      <div id="vocabulary" class="vocab-list"></div>
-    </div>
-
-    <div class="content-block">
-      <div class="quiz-heading"><h3>🧠 Mini Quiz</h3><span id="quizScore"></span></div>
-      <p id="quizQuestion" class="quiz-question"></p>
-      <div id="quizOptions" class="quiz-options"></div>
-      <p id="quizFeedback" class="quiz-feedback" aria-live="polite"></p>
-    </div>
-
-    <div class="modal-actions">
-      <button id="completeBtn" class="primary-btn">✓ Mark as completed</button>
-      <button data-close class="secondary-btn">Back to calendar</button>
-    </div>
-  </article>
-</div>
+<div id="modal" class="modal"><div class="backdrop" data-close></div><article class="modal-card">
+<button class="close" data-close>×</button><div class="modal-head"><div id="mIcon"></div><div><p id="mMonth" class="eyebrow dark"></p><h2 id="mTitle"></h2><small id="mDate"></small></div></div>
+<section><h3>📖 Cultural story</h3><div id="story" class="story"></div></section>
+<section><h3>🧩 Did you know?</h3><div id="facts" class="facts"></div></section>
+<section><h3>📚 English vocabulary <small>EN → KZ</small></h3><div id="vocab" class="vocab"></div></section>
+<section class="quiz"><div class="row"><h3>🧠 Mini quiz</h3><b id="counter"></b></div><div class="qtrack"><i id="qfill"></i></div><p id="question"></p><div id="options"></div><p id="feedback"></p><button id="next" class="btn" hidden>Next question →</button></section>
+<div id="result" class="result" hidden><div>🎉</div><h3 id="resultTitle"></h3><p id="resultText"></p></div>
+<div class="actions"><button id="complete" class="btn">✓ Mark as completed</button><button class="outline" data-close>Back to calendar</button></div>
+</article></div>
 <script src="script.js"></script>
-</body>
-</html>
+</body></html>
