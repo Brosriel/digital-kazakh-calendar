@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digital Heritage Hub — Kazakh National Holidays</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <div class="brand"><span class="brand-mark">✦</span><span>Digital Heritage Hub</span></div>
+    <div class="hero-copy">
+      <p class="eyebrow">ENGLISH LEARNING • KAZAKH CULTURE</p>
+      <h1>Digital interactive calendar<br>of Kazakh national holidays</h1>
+      <p class="subtitle">Explore traditions, learn English vocabulary, and test your knowledge.</p>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <section class="intro">
+    <div>
+      <p class="section-label">2026 • INTERACTIVE LEARNING</p>
+      <h2>Explore the year</h2>
+      <p>Click a highlighted month to open its cultural story and mini quiz.</p>
+    </div>
+    <div class="progress-card">
+      <span>Your progress</span>
+      <strong id="progressText">0 / 12 completed</strong>
+      <div class="progress-track"><div id="progressBar"></div></div>
+    </div>
+  </section>
+
+  <section id="calendar" class="calendar-grid" aria-label="Calendar months"></section>
+
+  <section class="learning-tip">
+    <div class="tip-icon">💡</div>
+    <div><strong>Learning tip</strong><p>Read the English text aloud, learn the vocabulary, and take the quiz for each month.</p></div>
+  </section>
+</main>
+
+<div id="modal" class="modal" aria-hidden="true">
+  <div class="modal-backdrop" data-close></div>
+  <article class="modal-card" role="dialog" aria-modal="true">
+    <button class="close-btn" data-close aria-label="Close">×</button>
+    <div id="modalIcon" class="modal-icon">🇰🇿</div>
+    <p id="modalMonth" class="section-label"></p>
+    <h2 id="modalTitle"></h2>
+    <p id="modalDescription" class="modal-description"></p>
+
+    <div class="content-block">
+      <h3>📚 Vocabulary</h3>
+      <div id="vocabulary" class="vocab-list"></div>
+    </div>
+
+    <div class="content-block">
+      <div class="quiz-heading"><h3>🧠 Mini Quiz</h3><span id="quizScore"></span></div>
+      <p id="quizQuestion" class="quiz-question"></p>
+      <div id="quizOptions" class="quiz-options"></div>
+      <p id="quizFeedback" class="quiz-feedback" aria-live="polite"></p>
+    </div>
+
+    <div class="modal-actions">
+      <button id="completeBtn" class="primary-btn">✓ Mark as completed</button>
+      <button data-close class="secondary-btn">Back to calendar</button>
+    </div>
+  </article>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
